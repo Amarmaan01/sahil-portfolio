@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8A2BE2;
+  --color-secondary: #00D4FF;
+  --color-background: #0B0B0B;
+  --color-surface-low: #1C1B1B;
+  --color-surface: #131313;
+  --color-surface-high: #2A2A2A;
+  --color-surface-highest: #353534;
+  --color-on-surface: #E5E2E1;
+  --color-on-surface-variant: #CFC2D7;
+  
+  --font-display: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-surface);
+    font-family: var(--font-body);
+    /* Intentional smoothing for dark mode */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(53, 53, 52, 0.4); /* surface-highest with opacity */
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(76, 67, 84, 0.15); /* Ghost Border */
+  }
+
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  }
+
+  .bg-gradient-signature {
+    background-image: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  }
+  
+  .glow-primary {
+    box-shadow: 0 0 30px rgba(138, 43, 226, 0.15);
+  }
+}
