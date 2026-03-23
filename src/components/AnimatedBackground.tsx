@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion } from 'framer-motion'
 
 export const AnimatedBackground = () => {
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -133,9 +133,6 @@ export const AnimatedBackground = () => {
     }
   }, [])
 
-  // Parallax calculations
-  const px = (typeof window !== 'undefined') ? (mousePosition.x / window.innerWidth - 0.5) * 50 : 0
-  const py = (typeof window !== 'undefined') ? (mousePosition.y / window.innerHeight - 0.5) * 50 : 0
 
   return (
     <div className="fixed inset-0 overflow-hidden pointer-events-none z-[-1] bg-[#020205] perspective-1000">

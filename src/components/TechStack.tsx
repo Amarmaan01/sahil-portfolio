@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Terminal, Code, Cpu, Database, Cloud } from 'lucide-react'
+import { Terminal, Code, Database, Cloud } from 'lucide-react'
 
 // Redesigned structured skills data
 const skillCategories = [
