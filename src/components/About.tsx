@@ -20,7 +20,7 @@ export const About = () => {
           </h2>
           <div className="space-y-4 text-[var(--color-on-surface-variant)] leading-relaxed text-lg">
             <p>
-              I am Amrinder Singh, a highly driven Full-Stack Engineer and 3rd-year B.Tech CSE student at Lovely Professional University. I specialize in bridging the gap between sophisticated aesthetics and deep technical implementations.
+              I am Sahil Dangi, a highly driven Full-Stack Engineer and 3rd-year B.Tech CSE student at Lovely Professional University. I specialize in bridging the gap between sophisticated aesthetics and deep technical implementations.
             </p>
             <p>
               As a <strong>Master of UI</strong> and a <strong>Backend Expert</strong>, I command the MERN stack with unparalleled precision—architecting real-time auction systems, collaborative AI whiteboards, and highly optimized scalable architectures.
@@ -39,8 +39,8 @@ export const About = () => {
         >
           <div className="relative w-full aspect-square md:aspect-[4/5] lg:aspect-[3/4] rounded-[2.5rem] overflow-hidden glass border border-[rgba(76,67,84,0.3)] shadow-[0_0_60px_rgba(138,43,226,0.15)] group">
             <img 
-              src="/images/profile.png" 
-              alt="Amrinder Singh Profile" 
+              src="/images/profile-photo.jpeg" 
+              alt="Sahil Dangi Profile" 
               className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out" 
             />
             {/* Dark gradient overlay mapping flawlessly to the dark tech theme */}
@@ -49,7 +49,7 @@ export const About = () => {
             
             <div className="absolute bottom-8 left-8 right-8 text-left">
                <h3 className="text-3xl lg:text-4xl font-bold font-display text-[var(--color-on-surface)] group-hover:text-[var(--color-primary)] transition-colors drop-shadow-[0_0_10px_rgba(0,0,0,0.8)]">
-                 Amrinder Singh
+                 Sahil Dangi
                </h3>
                <div className="h-1 w-12 bg-[var(--color-primary)] rounded-full mt-4 mb-3" />
                <p className="text-[var(--color-secondary)] font-bold text-sm tracking-[0.2em] uppercase drop-shadow-[0_0_10px_rgba(0,0,0,0.8)]">

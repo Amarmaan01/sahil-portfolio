@@ -22,11 +22,11 @@ export const Contact = () => {
             </p>
 
             <div className="flex flex-col gap-4 mt-8">
-              <a href="mailto:amrindersingh.asm@gmail.com" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-primary)] transition-colors group">
+              <a href="mailto:sahildangi.asm@gmail.com" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-primary)] transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-[var(--color-surface-high)] flex items-center justify-center group-hover:bg-[var(--color-primary)]/20 transition-colors">
                   <Mail size={18} />
                 </div>
-                <span className="font-medium">amrindersingh.asm@gmail.com</span>
+                <span className="font-medium">sahildangi.asm@gmail.com</span>
               </a>
               <a href="tel:+918288877178" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-secondary)] transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-[var(--color-surface-high)] flex items-center justify-center group-hover:bg-[var(--color-secondary)]/20 transition-colors">
@@ -34,17 +34,17 @@ export const Contact = () => {
                 </div>
                 <span className="font-medium">+91-8288877178</span>
               </a>
-              <a href="https://github.com/Amarmaan01" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-secondary)] transition-colors group">
+              <a href="https://github.com/SahilDangi" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-secondary)] transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-[var(--color-surface-high)] flex items-center justify-center group-hover:bg-[var(--color-secondary)]/20 transition-colors">
                   <Code size={18} />
                 </div>
-                <span className="font-medium">github.com/Amarmaan01</span>
+                <span className="font-medium">github.com/SahilDangi</span>
               </a>
-              <a href="https://www.linkedin.com/in/Amrinder2002" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-primary)] transition-colors group">
+              <a href="https://www.linkedin.com/in/Sahil2002" target="_blank" rel="noreferrer" className="flex items-center gap-4 text-[var(--color-on-surface)] hover:text-[var(--color-primary)] transition-colors group">
                 <div className="w-10 h-10 rounded-full bg-[var(--color-surface-high)] flex items-center justify-center group-hover:bg-[var(--color-primary)]/20 transition-colors">
                   <Users size={18} />
                 </div>
-                <span className="font-medium">linkedin.com/in/Amrinder2002</span>
+                <span className="font-medium">linkedin.com/in/Sahil2002</span>
               </a>
             </div>
           </motion.div>
@@ -87,7 +87,7 @@ export const Contact = () => {
       </div>
       
       <div className="text-center mt-12 text-sm text-[var(--color-on-surface-variant)]">
-        <p>© {new Date().getFullYear()} Amrinder Singh. Constructed with zero-compromise precision.</p>
+        <p>© {new Date().getFullYear()} Sahil Dangi. Constructed with zero-compromise precision.</p>
       </div>
     </section>
   )

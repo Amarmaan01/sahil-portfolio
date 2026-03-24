@@ -6,7 +6,7 @@ const projects = [
     title: "Real Time Online Auction Platform",
     description: "Architected a full-stack auction platform using MERN Stack with JWT Authentication and Role-Based Access Control. Integrated Socket.IO for real-time bidding, live countdowns, and outbid notifications. Implemented an escrow-based secure payment release using Razorpay.",
     tags: ["React", "Node.js", "MongoDB", "Express", "Socket.IO", "Razorpay"],
-    github: "https://github.com/Amarmaan01/auction-system",
+    github: "https://github.com/SahilDangi/auction-system",
     link: "",
     image: "/images/auctionsystempreview.png"
   },
@@ -22,7 +22,7 @@ const projects = [
     title: "Hobby Hub – Connect & Create",
     description: "A community-driven platform where users can join hobby-based clubs and participate in curated activities. Revamped the user UX and navigation flows, successfully elevating monthly active users by 32% through enhanced engagement loops.",
     tags: ["React", "Node.js", "MongoDB", "Express", "UX Design"],
-    github: "https://github.com/Amarmaan01/HobbyHub",
+    github: "https://github.com/SahilDangi/HobbyHub",
     link: "",
     image: "/images/hobbyhubpreview.png"
   },
@@ -30,7 +30,7 @@ const projects = [
     title: "Habit-Flow",
     description: "An intelligent habit tracker that monitors progress, provides highly customized summaries, and dynamically motivates users. Designed to keep users on the right track with persistent reminders and beautiful data visualizations.",
     tags: ["React", "Node.js", "MongoDB", "Tracking"],
-    github: "https://github.com/Amarmaan01/Habit-Flow",
+    github: "https://github.com/SahilDangi/Habit-Flow",
     link: "",
     image: "/images/habitflowpreview.png"
   }

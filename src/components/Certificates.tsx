@@ -70,14 +70,14 @@ export const Certificates = () => {
           </p>
           <div className="flex gap-4">
             <a 
-              href="/amar_general_cv.pdf" 
+              href="/sahil_general_cv.pdf" 
               target="_blank" 
               className="bg-[var(--color-surface-highest)] border border-[var(--color-surface-highest)] text-[var(--color-on-surface)] px-6 py-3 rounded-lg flex items-center gap-2 hover:border-[var(--color-primary)] transition-all"
             >
               <ExternalLink size={18} /> View CV
             </a>
             <a 
-              href="/amar_general_cv.pdf" 
+              href="/sahil_general_cv.pdf" 
               download 
               className="bg-gradient-signature text-[#2C0051] font-bold px-6 py-3 rounded-lg flex items-center gap-2 hover:scale-[1.02] transition-transform shadow-[0_0_20px_rgba(138,43,226,0.2)]"
             >

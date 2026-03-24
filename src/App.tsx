@@ -36,7 +36,7 @@ const HeroVisual = () => {
         {/* Mock Code Elements */}
         <div className="font-mono text-sm sm:text-base space-y-2.5 text-[var(--color-on-surface-variant)]">
           <p><span className="text-[#ff7b72]">const</span> <span className="text-[#79c0ff]">engineer</span> <span className="text-[#ff7b72]">=</span> {'{'}</p>
-          <p className="pl-6"><span className="text-[var(--color-primary)]">name:</span> <span className="text-[#a5d6ff]">"Amrinder Singh"</span>,</p>
+          <p className="pl-6"><span className="text-[var(--color-primary)]">name:</span> <span className="text-[#a5d6ff]">"Sahil Dangi"</span>,</p>
           <p className="pl-6"><span className="text-[var(--color-primary)]">titles:</span> [</p>
           <p className="pl-12"><span className="text-[#a5d6ff]">"Master of UI"</span>,</p>
           <p className="pl-12"><span className="text-[#a5d6ff]">"Backend Expert"</span></p>
@@ -73,7 +73,7 @@ const Hero = () => (
         </h1>
         
         <p className="text-lg text-[var(--color-on-surface-variant)] leading-relaxed mt-6">
-          Hi, I'm <strong className="text-[var(--color-on-surface)]">Amrinder Singh</strong>. A visionary Full-Stack Engineer, <strong>Master of UI</strong>, and <strong>Backend Expert</strong>. I architect scalable MERN systems and infuse them with AI-driven capabilities to create unparalleled user experiences.
+          Hi, I'm <strong className="text-[var(--color-on-surface)]">Sahil Dangi</strong>. A visionary Full-Stack Engineer, <strong>Master of UI</strong>, and <strong>Backend Expert</strong>. I architect scalable MERN systems and infuse them with AI-driven capabilities to create unparalleled user experiences.
         </p>
         
         <div className="flex flex-wrap gap-4 pt-4 mt-8">
@@ -129,7 +129,7 @@ const Navbar = () => {
           </div>
           <div className="flex flex-col">
             <span className="font-display font-bold text-xl md:text-2xl text-[var(--color-on-surface)] tracking-tight drop-shadow-[0_0_10px_rgba(255,255,255,0.2)] group-hover:text-white transition-colors duration-300">
-              Amrinder
+              Sahil
             </span>
             <span className="text-[9px] md:text-[10px] text-[var(--color-primary)] uppercase tracking-[0.25em] font-bold -mt-0.5 opacity-80 group-hover:opacity-100 group-hover:glow-primary transition-all duration-300">
               Digital Portfolio
@@ -159,7 +159,7 @@ const Navbar = () => {
               </a>
             )
           })}
-          <a href="/amar_general_cv.pdf" target="_blank" className="text-sm font-bold bg-[var(--color-surface-lowest)] border border-[var(--color-secondary)]/30 text-[var(--color-secondary)] px-5 py-2 rounded-lg hover:bg-[var(--color-secondary)]/20 transition-all shadow-[0_0_15px_rgba(0,212,255,0.1)] ml-4">
+          <a href="/sahil_general_cv.pdf" target="_blank" className="text-sm font-bold bg-[var(--color-surface-lowest)] border border-[var(--color-secondary)]/30 text-[var(--color-secondary)] px-5 py-2 rounded-lg hover:bg-[var(--color-secondary)]/20 transition-all shadow-[0_0_15px_rgba(0,212,255,0.1)] ml-4">
             VIEW CV
           </a>
         </div>
@@ -194,7 +194,7 @@ const Navbar = () => {
                 </a>
               )
             })}
-            <a href="/amar_general_cv.pdf" target="_blank" className="mt-4 text-base font-bold bg-[var(--color-surface-lowest)] border border-[var(--color-secondary)]/30 text-[var(--color-secondary)] px-8 py-3 rounded-lg flex items-center justify-center">
+            <a href="/sahil_general_cv.pdf" target="_blank" className="mt-4 text-base font-bold bg-[var(--color-surface-lowest)] border border-[var(--color-secondary)]/30 text-[var(--color-secondary)] px-8 py-3 rounded-lg flex items-center justify-center">
               VIEW CV
             </a>
           </motion.div>
